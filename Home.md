@@ -2,7 +2,7 @@
 A Pet Simulator 99 macro for Windows.
 
 ## Functionality
-This macro hatches drops stuff in the last zone, grinds it, and completes related tasks:
+This macro drops stuff in the last zone, grinds it, and completes related tasks:
 - Drops items in the last zone.
 - Eats fruit as often as you want.
 - Claims free gifts.
